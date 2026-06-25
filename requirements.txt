@@ -1,0 +1,20 @@
+# Core scientific stack
+numpy>=1.26
+scipy>=1.11
+pandas>=2.1
+scikit-learn>=1.4
+matplotlib>=3.8
+
+# Physiological signal IO (PhysioNet WFDB + EDF for PSG/HSP)
+wfdb>=4.1
+pyedflib>=0.1.36
+
+# Gradient-boosted baseline
+xgboost>=2.0
+
+# Deep model (CPU build is fine). Optional: pipeline degrades gracefully if absent.
+# torch>=2.2
+
+# Utilities
+tqdm>=4.66
+joblib>=1.3

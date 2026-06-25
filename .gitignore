@@ -1,0 +1,19 @@
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# data, never commit raw clinical recordings (HSP license forbids redistribution)
+/data/*
+!/data/.gitkeep
+
+# model + run outputs
+/artifacts/*
+!/artifacts/.gitkeep
+
+# os / editor
+.DS_Store
+.idea/
+.vscode/
