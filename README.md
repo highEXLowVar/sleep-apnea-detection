@@ -39,13 +39,12 @@ Agreement, do the required training and then read from the BDSP S3 access
 point, and the raw data cannot be redistributed. That can take a while to come
 through, so i build on the open Apnea-ECG and swap the loader once access lands.
 
-### Getting HSP access (todo for me)
+### Getting HSP access (todo if you are credentialed at https://bdsp.io)
 
-1. register and get credentialed at https://bdsp.io
-2. sign the HSP v2.0 Data Use Agreement and finish the training
-3. set up AWS creds for the access point
+1. finish the training
+2. set up AWS creds for the access point
    (arn:aws:s3:us-east-1:184438910517:accesspoint/bdsp-psg-access-point/PSG/)
-4. sync a few studies locally, then point HspDataset at them
+3. sync a few studies locally, then point HspDataset at them
 
 Once i have a sample i need to check the two spots marked CONFIRM in
 src/data/hsp.py (the EDF channel names and the annotation CSV column names).
